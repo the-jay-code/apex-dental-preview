@@ -8,7 +8,6 @@
   groups.forEach(function (sel) {
     document.querySelectorAll(sel).forEach(function (el, i) {
       el.classList.add('reveal');
-      el.style.setProperty('--d', (i % 6) * 90 + 'ms');
       els.push(el);
     });
   });
@@ -16,7 +15,7 @@
     entries.forEach(function (e) {
       if (e.isIntersecting) {
         var el = e.target; el.classList.add('in'); io.unobserve(el);
-        setTimeout(function () { el.classList.remove('reveal', 'in'); el.style.removeProperty('--d'); }, 1500);
+        setTimeout(function () { el.classList.remove('reveal', 'in'); }, 1200);
       }
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
