@@ -144,7 +144,7 @@ h1 em, h2 em { color: var(--purple); font-weight: 300; }
 .reviews-band:before { content: ""; position: absolute; right: -120px; top: -60px; width: 520px; height: 460px; background: var(--lav); clip-path: polygon(50% 0, 100% 100%, 0 100%); opacity: 0.8; }
 .reviews-band .reviews { position: relative; }
 .book-band { position: relative; background-size: cover; background-position: center; }
-.book-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(28,20,48,0.94) 0%, rgba(34,17,63,0.86) 50%, rgba(34,17,63,0.70) 100%); }
+.book-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(28,20,48,0.92) 0%, rgba(34,17,63,0.78) 50%, rgba(34,17,63,0.50) 100%); }
 .book-band .book { position: relative; padding-top: 120px; }
 .book-band .book-copy h2 { color: #fff; }
 .book-band .book-copy h2 em { color: var(--gold-soft); }
@@ -183,7 +183,7 @@ h2 { font-size: 58px; line-height: 1.04; letter-spacing: -0.02em; }
 
 /* braces */
 .braces { position: relative; color: #fff; background:
-  linear-gradient(90deg, rgba(28,20,48,0.97) 0%, rgba(34,17,63,0.90) 45%, rgba(34,17,63,0.78) 100%),
+  linear-gradient(90deg, rgba(28,20,48,0.95) 0%, rgba(34,17,63,0.82) 45%, rgba(34,17,63,0.55) 100%),
   url(img/photo-3.jpg) center / cover; }
 .braces-inner { display: flex; gap: 80px; padding-top: 120px; padding-bottom: 120px; }
 .braces-copy { flex: 1 1 45%; }
